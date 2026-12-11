@@ -4,8 +4,22 @@
   "title": "hello",
   "titleGenerationStatus": "failed",
   "createdAt": 1796885359752,
-  "updatedAt": 1796885366228,
-  "lastResponseAt": 1796885359837,
-  "sessionId": null,
-  "currentNote": "八股/AI Infra.md"
+  "updatedAt": 1796891746563,
+  "lastResponseAt": 1796891746563,
+  "sessionId": "01a25ec2-cce4-7831-8b3c-a112b60dcbd0",
+  "providerState": {
+    "threadId": "01a25ec2-cce4-7831-8b3c-a112b60dcbd0",
+    "sessionFilePath": "C:\\Users\\28208\\.codex\\sessions\\2026\\12\\10\\rollout-2026-12-10T15-02-34-01a25ec2-cce4-7831-8b3c-a112b60dcbd0.jsonl",
+    "transcriptRootPath": "C:\\Users\\28208\\.codex\\sessions"
+  },
+  "usage": {
+    "inputTokens": 33545,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 32256,
+    "contextWindow": 258400,
+    "contextWindowIsAuthoritative": true,
+    "contextTokens": 33545,
+    "percentage": 13,
+    "model": "gpt-6-sol"
+  }
 }

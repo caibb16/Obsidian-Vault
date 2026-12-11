@@ -44,8 +44,8 @@
       "cliPathsByHost": {
         "device:c7159848-a857-4615-bf07-882997cfe647": "C:\\nvm4w\\nodejs\\node_modules\\@openai\\codex\\node_modules\\@openai\\codex-win32-x64\\vendor\\x86_64-pc-windows-msvc\\bin\\codex.exe"
       },
-      "customModels": "",
-      "reasoningSummary": "detailed",
+      "customModels": "gpt-6-sol",
+      "reasoningSummary": "auto",
       "environmentVariables": "",
       "environmentHash": "",
       "installationMethodsByHost": {
@@ -82,7 +82,7 @@
   "settingsProvider": "claude",
   "savedProviderModel": {
     "claude": "sonnet",
-    "codex": "gpt-5.5"
+    "codex": "gpt-6-sol"
   },
   "savedProviderEffort": {
     "claude": "high",
